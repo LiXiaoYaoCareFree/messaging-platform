@@ -1,0 +1,200 @@
+{
+  "id": "2026-04-11-195310",
+  "generated_at": "2026-04-11T11:53:10.433951Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-lan",
+      "title": "项目概览",
+      "file": "1-xiang-mu-gai-lan.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-qi-dong",
+      "title": "快速启动",
+      "file": "2-kuai-su-qi-dong.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-kai-fa-huan-jing-pei-zhi",
+      "title": "开发环境配置",
+      "file": "3-kai-fa-huan-jing-pei-zhi.md",
+      "section": "入门指南",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "4-xiang-mu-mu-lu-jie-gou",
+      "title": "项目目录结构",
+      "file": "4-xiang-mu-mu-lu-jie-gou.md",
+      "section": "入门指南",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-ling-yu-qu-dong-she-ji-jia-gou",
+      "title": "领域驱动设计架构",
+      "file": "5-ling-yu-qu-dong-she-ji-jia-gou.md",
+      "section": "深度解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-grpc-apishe-ji-yu-sheng-cheng",
+      "title": "gRPC API设计与生成",
+      "file": "6-grpc-apishe-ji-yu-sheng-cheng.md",
+      "section": "深度解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-tong-zhi-fa-song-ling-yu",
+      "title": "通知发送领域",
+      "file": "7-tong-zhi-fa-song-ling-yu.md",
+      "section": "深度解析",
+      "group": "核心领域模型",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-qu-dao-yu-gong-ying-shang-guan-li",
+      "title": "渠道与供应商管理",
+      "file": "8-qu-dao-yu-gong-ying-shang-guan-li.md",
+      "section": "深度解析",
+      "group": "核心领域模型",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "9-mo-ban-pei-zhi-xi-tong",
+      "title": "模板配置系统",
+      "file": "9-mo-ban-pei-zhi-xi-tong.md",
+      "section": "深度解析",
+      "group": "核心领域模型",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-pei-e-kong-zhi-ji-zhi",
+      "title": "配额控制机制",
+      "file": "10-pei-e-kong-zhi-ji-zhi.md",
+      "section": "深度解析",
+      "group": "核心领域模型",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "11-shu-ju-cang-ku-yu-huan-cun-she-ji",
+      "title": "数据仓库与缓存设计",
+      "file": "11-shu-ju-cang-ku-yu-huan-cun-she-ji.md",
+      "section": "深度解析",
+      "group": "基础设施层",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-shi-jian-qu-dong-jia-gou",
+      "title": "事件驱动架构",
+      "file": "12-shi-jian-qu-dong-jia-gou.md",
+      "section": "深度解析",
+      "group": "基础设施层",
+      "level": "Advanced"
+    },
+    {
+      "slug": "13-ding-shi-ren-wu-yu-diao-du-qi",
+      "title": "定时任务与调度器",
+      "file": "13-ding-shi-ren-wu-yu-diao-du-qi.md",
+      "section": "深度解析",
+      "group": "基础设施层",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-rong-zai-qie-huan-ji-zhi",
+      "title": "容灾切换机制",
+      "file": "14-rong-zai-qie-huan-ji-zhi.md",
+      "section": "深度解析",
+      "group": "高可用特性",
+      "level": "Advanced"
+    },
+    {
+      "slug": "15-xian-liu-yu-rong-duan-jiang-ji",
+      "title": "限流与熔断降级",
+      "file": "15-xian-liu-yu-rong-duan-jiang-ji.md",
+      "section": "深度解析",
+      "group": "高可用特性",
+      "level": "Advanced"
+    },
+    {
+      "slug": "16-mi-deng-xing-she-ji",
+      "title": "幂等性设计",
+      "file": "16-mi-deng-xing-she-ji.md",
+      "section": "深度解析",
+      "group": "高可用特性",
+      "level": "Advanced"
+    },
+    {
+      "slug": "17-fen-pian-diao-du-ce-lue",
+      "title": "分片调度策略",
+      "file": "17-fen-pian-diao-du-ce-lue.md",
+      "section": "深度解析",
+      "group": "高可用特性",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-kafkaxiao-xi-chu-li",
+      "title": "Kafka消息处理",
+      "file": "18-kafkaxiao-xi-chu-li.md",
+      "section": "深度解析",
+      "group": "消息队列集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-yi-bu-ren-wu-bian-pai",
+      "title": "异步任务编排",
+      "file": "19-yi-bu-ren-wu-bian-pai.md",
+      "section": "深度解析",
+      "group": "消息队列集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "20-fen-bu-shi-lian-lu-zhui-zong",
+      "title": "分布式链路追踪",
+      "file": "20-fen-bu-shi-lian-lu-zhui-zong.md",
+      "section": "深度解析",
+      "group": "可观测性",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "21-prometheusjian-kong-zhi-biao",
+      "title": "Prometheus监控指标",
+      "file": "21-prometheusjian-kong-zhi-biao.md",
+      "section": "深度解析",
+      "group": "可观测性",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "22-elkri-zhi-guan-li",
+      "title": "ELK日志管理",
+      "file": "22-elkri-zhi-guan-li.md",
+      "section": "深度解析",
+      "group": "可观测性",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "23-yi-lai-zhu-ru-yu-zu-jian-guan-li",
+      "title": "依赖注入与组件管理",
+      "file": "23-yi-lai-zhu-ru-yu-zu-jian-guan-li.md",
+      "section": "深度解析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "24-dan-yuan-ce-shi-shi-jian",
+      "title": "单元测试实践",
+      "file": "24-dan-yuan-ce-shi-shi-jian.md",
+      "section": "深度解析",
+      "group": "测试策略",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "25-ji-cheng-ce-shi-ti-xi",
+      "title": "集成测试体系",
+      "file": "25-ji-cheng-ce-shi-ti-xi.md",
+      "section": "深度解析",
+      "group": "测试策略",
+      "level": "Intermediate"
+    }
+  ]
+}

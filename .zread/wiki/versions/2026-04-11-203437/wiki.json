@@ -1,0 +1,226 @@
+{
+  "id": "2026-04-11-203437",
+  "generated_at": "2026-04-11T12:34:37.091004Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-gai-lan-yi-ji-liu-liang-tong-zhi-ping-tai",
+      "title": "概览：亿级流量通知平台",
+      "file": "1-gai-lan-yi-ji-liu-liang-tong-zhi-ping-tai.md",
+      "section": "快速开始",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-shang-shou-huan-jing-da-jian-yu-qi-dong",
+      "title": "快速上手：环境搭建与启动",
+      "file": "2-kuai-su-shang-shou-huan-jing-da-jian-yu-qi-dong.md",
+      "section": "快速开始",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-he-xin-liu-cheng-fa-song-tiao-tong-zhi",
+      "title": "核心流程：发送一条通知",
+      "file": "3-he-xin-liu-cheng-fa-song-tiao-tong-zhi.md",
+      "section": "快速开始",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-jia-gou-zong-lan-fen-ceng-she-ji-yu-mo-kuai-zhi-ze",
+      "title": "架构总览：分层设计与模块职责",
+      "file": "4-jia-gou-zong-lan-fen-ceng-she-ji-yu-mo-kuai-zhi-ze.md",
+      "section": "深度解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-ling-yu-mo-xing-he-xin-shi-ti-yu-ye-wu-chou-xiang",
+      "title": "领域模型：核心实体与业务抽象",
+      "file": "5-ling-yu-mo-xing-he-xin-shi-ti-yu-ye-wu-chou-xiang.md",
+      "section": "深度解析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "6-qu-dao-chou-xiang-tong-jie-kou-she-ji",
+      "title": "渠道抽象：统一接口设计",
+      "file": "6-qu-dao-chou-xiang-tong-jie-kou-she-ji.md",
+      "section": "深度解析",
+      "group": "多渠道通知引擎",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-zhi-neng-lu-you-qu-dao-xuan-ze-yu-jiang-ji-ce-lue",
+      "title": "智能路由：渠道选择与降级策略",
+      "file": "7-zhi-neng-lu-you-qu-dao-xuan-ze-yu-jiang-ji-ce-lue.md",
+      "section": "深度解析",
+      "group": "多渠道通知引擎",
+      "level": "Advanced"
+    },
+    {
+      "slug": "8-shi-wu-xiao-xi-yu-fa-song-yu-que-ren-ji-zhi",
+      "title": "事务消息：预发送与确认机制",
+      "file": "8-shi-wu-xiao-xi-yu-fa-song-yu-que-ren-ji-zhi.md",
+      "section": "深度解析",
+      "group": "事务通知机制",
+      "level": "Advanced"
+    },
+    {
+      "slug": "9-zhuang-tai-hui-cha-shi-wu-ke-kao-xing-bao-zhang",
+      "title": "状态回查：事务可靠性保障",
+      "file": "9-zhuang-tai-hui-cha-shi-wu-ke-kao-xing-bao-zhang.md",
+      "section": "深度解析",
+      "group": "事务通知机制",
+      "level": "Advanced"
+    },
+    {
+      "slug": "10-diao-du-mo-shi-li-ji-fa-song-yu-ding-shi-fa-song",
+      "title": "调度模式：立即发送与定时发送",
+      "file": "10-diao-du-mo-shi-li-ji-fa-song-yu-ding-shi-fa-song.md",
+      "section": "深度解析",
+      "group": "发送策略体系",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "11-pi-liang-fa-song-xing-neng-you-hua-yu-zi-yuan-kong-zhi",
+      "title": "批量发送：性能优化与资源控制",
+      "file": "11-pi-liang-fa-song-xing-neng-you-hua-yu-zi-yuan-kong-zhi.md",
+      "section": "深度解析",
+      "group": "发送策略体系",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-jie-ru-guan-li-ye-wu-fang-zhu-ce-yu-pei-zhi",
+      "title": "接入管理：业务方注册与配置",
+      "file": "12-jie-ru-guan-li-ye-wu-fang-zhu-ce-yu-pei-zhi.md",
+      "section": "深度解析",
+      "group": "业务方接入与鉴权",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "13-an-quan-ji-zhi-token-jian-quan-yu-jie-kou-ban-ben-kong-zhi",
+      "title": "安全机制：Token 鉴权与接口版本控制",
+      "file": "13-an-quan-ji-zhi-token-jian-quan-yu-jie-kou-ban-ben-kong-zhi.md",
+      "section": "深度解析",
+      "group": "业务方接入与鉴权",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-pei-e-she-ji-rong-liang-gui-hua-yu-xian-zhi-ce-lue",
+      "title": "配额设计：容量规划与限制策略",
+      "file": "14-pei-e-she-ji-rong-liang-gui-hua-yu-xian-zhi-ce-lue.md",
+      "section": "深度解析",
+      "group": "资源控制与配额管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-xian-liu-rong-duan-gao-bing-fa-xia-de-zi-wo-bao-hu",
+      "title": "限流熔断：高并发下的自我保护",
+      "file": "15-xian-liu-rong-duan-gao-bing-fa-xia-de-zi-wo-bao-hu.md",
+      "section": "深度解析",
+      "group": "资源控制与配额管理",
+      "level": "Advanced"
+    },
+    {
+      "slug": "16-fu-wu-zhi-li-zhu-ce-fa-xian-yu-fu-zai-jun-heng",
+      "title": "服务治理：注册发现与负载均衡",
+      "file": "16-fu-wu-zhi-li-zhu-ce-fa-xian-yu-fu-zai-jun-heng.md",
+      "section": "深度解析",
+      "group": "高可用架构设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "17-gu-zhang-zhuan-yi-rong-cuo-ji-zhi-yu-jiang-ji-fang-an",
+      "title": "故障转移：容错机制与降级方案",
+      "file": "17-gu-zhang-zhuan-yi-rong-cuo-ji-zhi-yu-jiang-ji-fang-an.md",
+      "section": "深度解析",
+      "group": "高可用架构设计",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-huan-cun-ce-lue-duo-ji-huan-cun-yu-zhi-xing",
+      "title": "缓存策略：多级缓存与一致性",
+      "file": "18-huan-cun-ce-lue-duo-ji-huan-cun-yu-zhi-xing.md",
+      "section": "深度解析",
+      "group": "高并发性能优化",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-fen-ku-fen-biao-shu-ju-fen-pian-yu-lu-you-suan-fa",
+      "title": "分库分表：数据分片与路由算法",
+      "file": "19-fen-ku-fen-biao-shu-ju-fen-pian-yu-lu-you-suan-fa.md",
+      "section": "深度解析",
+      "group": "高并发性能优化",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-yi-bu-chu-li-xiao-xi-dui-lie-yu-xue-feng-tian-gu",
+      "title": "异步处理：消息队列与削峰填谷",
+      "file": "20-yi-bu-chu-li-xiao-xi-dui-lie-yu-xue-feng-tian-gu.md",
+      "section": "深度解析",
+      "group": "高并发性能优化",
+      "level": "Advanced"
+    },
+    {
+      "slug": "21-shu-ju-fang-wen-ceng-repository-mo-shi",
+      "title": "数据访问层：Repository 模式",
+      "file": "21-shu-ju-fang-wen-ceng-repository-mo-shi.md",
+      "section": "深度解析",
+      "group": "数据持久化与存储",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "22-fen-ku-fen-biao-shi-jian-she-ji-yu-shi-xian",
+      "title": "分库分表实践：设计与实现",
+      "file": "22-fen-ku-fen-biao-shi-jian-she-ji-yu-shi-xian.md",
+      "section": "深度解析",
+      "group": "数据持久化与存储",
+      "level": "Advanced"
+    },
+    {
+      "slug": "23-jian-kong-ti-xi-zhi-biao-cai-ji-yu-gao-jing-pei-zhi",
+      "title": "监控体系：指标采集与告警配置",
+      "file": "23-jian-kong-ti-xi-zhi-biao-cai-ji-yu-gao-jing-pei-zhi.md",
+      "section": "深度解析",
+      "group": "可观测性与监控",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "24-xing-neng-zhui-zong-fen-bu-shi-lian-lu-yu-ri-zhi-fen-xi",
+      "title": "性能追踪：分布式链路与日志分析",
+      "file": "24-xing-neng-zhui-zong-fen-bu-shi-lian-lu-yu-ri-zhi-fen-xi.md",
+      "section": "深度解析",
+      "group": "可观测性与监控",
+      "level": "Advanced"
+    },
+    {
+      "slug": "25-grpc-jie-kou-xie-yi-ding-yi-yu-dai-ma-sheng-cheng",
+      "title": "gRPC 接口：协议定义与代码生成",
+      "file": "25-grpc-jie-kou-xie-yi-ding-yi-yu-dai-ma-sheng-cheng.md",
+      "section": "深度解析",
+      "group": "API 设计与实现",
+      "level": "Beginner"
+    },
+    {
+      "slug": "26-http-jie-kou-restful-api-she-ji",
+      "title": "HTTP 接口：RESTful API 设计",
+      "file": "26-http-jie-kou-restful-api-she-ji.md",
+      "section": "深度解析",
+      "group": "API 设计与实现",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "27-pei-zhi-guan-li-dong-tai-pei-zhi-yu-re-geng-xin",
+      "title": "配置管理：动态配置与热更新",
+      "file": "27-pei-zhi-guan-li-dong-tai-pei-zhi-yu-re-geng-xin.md",
+      "section": "深度解析",
+      "group": "部署与运维",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "28-bu-shu-fang-an-rong-qi-hua-yu-bian-pai",
+      "title": "部署方案：容器化与编排",
+      "file": "28-bu-shu-fang-an-rong-qi-hua-yu-bian-pai.md",
+      "section": "深度解析",
+      "group": "部署与运维",
+      "level": "Intermediate"
+    }
+  ]
+}
